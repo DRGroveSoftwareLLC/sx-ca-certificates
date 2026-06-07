@@ -1,0 +1,7 @@
+The source files in this repository are licensed under ISC and the copyright is held by StageX Maintainers.
+
+NSS is available under the Mozilla Public License, version 2
+
+ca-certificates source code is copyright Alpine Linux
+
+mk-ca-bundle.pl is Copyright Daniel Stenberg, et al and licensed under curl
